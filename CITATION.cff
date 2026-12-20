@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research package, please cite the associated manuscript and source data products."
+title: "Seasonal climate forecasts and vegetation anomaly onset in Germany"
+type: software
+authors:
+  - family-names: Yakar
+    given-names: Funda
+version: "1.0.0"
+keywords:
+  - NDVI
+  - seasonal forecasts
+  - vegetation anomaly onset
+  - rolling-origin evaluation
