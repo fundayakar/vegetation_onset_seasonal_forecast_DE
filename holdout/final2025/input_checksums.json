@@ -1,0 +1,11 @@
+{
+  "upload/5cdf583b2bbd8e1593cdbdebf0863621.nc": "9f841bf18d8924895616d353fb5b59b490f10f85d61cd64b20888a39cfd23c96",
+  "previous/e87318e8eb1e051a16fa0ecef92a0e78.nc": "4d400d013cb24f63d8e272ad8722c3b280acec108665813b89ea64b514222335",
+  "upload/phase8_fixed_weights.csv": "486f0be773931e509c515b6d7afce48ea39f0802927ca538f390d5403fe0d3c9",
+  "results/forecasts_and_hindcasts.csv": "215cb05d6b580c11c90e08f59ca3f7315915ffb61e75ff7502e03277566f24b5",
+  "holdout_inputs/common_features.csv": "4da23304fae9ebf401687ad532f17f21f737288a944e1d8187ae1cdcdf198dc7",
+  "holdout_2025/manifest.json": "106ef3ff519713f626d2c290d073517702ba0a6e7a4914e6c68580d5771d6a8c",
+  "holdout_inputs/probabilities_awaiting_seasonal_forecast.csv": "62373e81107d7c15c08839b3183361bea9880ebb117c50b2a7964878f06385b7",
+  "holdout_inputs/heldout_ndvi.csv": "4b3d13d9ae058e22eb0c27830e30db9162fc2faa25bb9b80a653f65946067d60",
+  "phase8_climate_anomalies_2025.csv": "230f403c7d2f6c456fea685935dc8c2c05472c1b2dedd414efb2dafc3718a50e"
+}
