@@ -1,0 +1,5 @@
+model,variant,size,max
+RF,antecedent,3360,2.220446049250313e-16
+RF,forecast_shift,3360,2.220446049250313e-16
+XGBoost,antecedent,3360,1.1102230246251565e-16
+XGBoost,forecast_shift,3360,1.1102230246251565e-16
